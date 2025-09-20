@@ -168,7 +168,3 @@ mvn test
 mvn clean package
 java -jar target/library-api-0.0.1-SNAPSHOT.jar
 ```
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
